@@ -3,7 +3,7 @@ name: manibot
 
 services:
   bot:
-    image: ghcr.io/manivela/manibot:latest
+    image: ghcr.io/yunusgulcu/manibot:latest
     env_file: .env
     restart: always
     init: true # reaps orphaned yt-dlp/deno processes

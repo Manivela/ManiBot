@@ -120,7 +120,7 @@ who dropped which game role.
 
 ## Self-hosting (Docker)
 
-Every push to `main` makes CI publish `ghcr.io/manivela/manibot:latest`. `deploy/compose.yaml`
+Every push to `main` makes CI publish the image. `deploy/compose.yaml`
 runs it next to an updater that pulls `latest` every 5 minutes and recreates the bot when the
 image or `.env` changed. Nothing is exposed to the internet; secrets live only in `.env`.
 

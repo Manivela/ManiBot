@@ -43,4 +43,4 @@ jobs:
           build-args: |
             GIT_SHA=${{ github.sha }}
             RELEASE_VERSION=gh-${{ github.run_number }}
-          tags: ghcr.io/manivela/manibot:latest
+          tags: ghcr.io/yunusgulcu/manibot:latest

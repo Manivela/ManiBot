@@ -7,7 +7,7 @@ const store = require("./games/store");
 const upstash = require("./utils/upstash");
 const { silent } = require("./utils/silent");
 
-const REPO_URL = "https://github.com/Manivela/ManiBot";
+const REPO_URL = "https://github.com/yunusgulcu/ManiBot";
 
 const announceDeploy = async (client) => {
   const sha = process.env.GIT_SHA;
